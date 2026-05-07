@@ -1,0 +1,10 @@
+{% block content %}
+    <form action="" method="post">
+        {{ form.hidden_tag() }}
+        <p>{{ form.post.label }} {{ form.post }} {{ form.submit }}</p>
+    </form>
+
+    {% if html_output %}
+        <p>{{ html_output }}</p>
+    {% endif %}
+{% endblock %}
